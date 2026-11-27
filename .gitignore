@@ -6,12 +6,12 @@ __pycache__/
 mlruns/
 
 # data is big and licensed: never commit it
-data/raw/
-data/keypoints/
-data/debug/
 *.rar
 *.zip
 
 # the manifest and hand-made annotations ARE small and worth versioning
 !data/manifest.csv
 !data/annotations/
+
+# raw videos are too big for GitHub (keep on Google Drive)
+data/raw/

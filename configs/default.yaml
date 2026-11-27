@@ -17,6 +17,9 @@ preprocess:
   target_fps: 15
   max_gap_s: 0.3          # interpolate keypoint gaps up to this long, mask longer ones
 
+features:
+  version: B              # A = 8 fall signals only | B = 34 core (default) | C = 76 full pose + velocities
+
 labels:
   # FallVision: the archive FOLDER is the label (f_raw_b_1 = falls from bed). File-name letters D/N/M are not labels.
   fallvision_folder_labels: {f_: fall, nf_: adl, n_: adl, adl: adl}   # non-fall folder names unverified: unknown folders are skipped
