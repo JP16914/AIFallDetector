@@ -1,0 +1,10 @@
+rtmlib
+onnxruntime
+opencv-python
+numpy
+pandas
+pyyaml
+tqdm
+scikit-learn
+pytest
+# added later: torch, mlflow, optuna

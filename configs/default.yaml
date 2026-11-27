@@ -1,0 +1,33 @@
+paths:
+  raw: data/raw
+  keypoints: data/keypoints
+  manifest: data/manifest.csv
+  annotations: data/annotations      # optional hand-made onset/landing files
+
+pose:
+  mode: balanced          # rtmlib: performance | balanced | lightweight
+  device: cpu
+  backend: onnxruntime
+  max_fps: 15             # drop frames above this rate while extracting (we resample to 15 fps anyway)
+  min_conf: 0.3           # a joint below this is "unseen"
+  min_person_joints: 6    # a detection needs this many confident joints to count as a person
+  multi_frac: 0.10        # clip is "multi" if >=2 people appear in at least this fraction of frames
+
+preprocess:
+  target_fps: 15
+  max_gap_s: 0.3          # interpolate keypoint gaps up to this long, mask longer ones
+
+labels:
+  # FallVision: the archive FOLDER is the label (f_raw_b_1 = falls from bed). File-name letters D/N/M are not labels.
+  fallvision_folder_labels: {f_: fall, nf_: adl, n_: adl, adl: adl}   # non-fall folder names unverified: unknown folders are skipped
+  fallvision_scenarios: {B: bed, C: chair, S: stand}   # from 'raw_<b|c|s>_' in the folder name
+  fallvision_fall_tail_s: 1.0   # clip-level only: last N seconds of a fall clip = "fall" (clips end at landing)
+  gmdcsa_fall_s: 1.2            # first N seconds of a "Falling" segment = fall, rest = fallen
+  urfd_fps_fallback: 30.0
+
+splits:
+  default: train
+  gmdcsa24: {val_subjects: [1, 2], test_subjects: [3, 4]}
+
+upfall:
+  camera: 2
