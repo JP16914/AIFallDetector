@@ -1,0 +1,52 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" stroke="#173559" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="shell" x2=".25" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#c8e1ff"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".35" cy=".26" r=".8">
+      <stop stop-color="#549eff"/>
+      <stop offset=".6" stop-color="#204cb3"/>
+      <stop offset="1" stop-color="#0c2045"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#719bc8" stroke-width=".8" opacity=".7">
+    <path d="M13 55l138-45M17 127l166-54M137 12v89M22 37v78" stroke-dasharray="3 5"/>
+    <path d="M14 32h10m-5-5v10M169 24h8m-4-4v8M78 122h8m-4-4v8M34 20h15m-10-4v8M184 55v9m-4-4h8"/>
+    <circle cx="155" cy="36" r="2"/>
+  </g>
+  <!-- Wall plate and pivot arm -->
+  <path fill="#89ade3" d="M151 68l7-3q3-1 6 1l15 9q4 2 4 7v36q0 4-3 5l-7 3z"/>
+  <path fill="url(#shell)" d="M148 73q0-7 6-4l18 10q4 2 4 7v36q0 6-6 3l-18-10q-4-2-4-7z"/>
+  <path stroke="#7796be" d="M154 76l2 1m13 40 2 1m-17-10 2 1m13-23 2 1"/>
+  <ellipse cx="159" cy="97" rx="9" ry="12" fill="#255de0" transform="rotate(-20 159 97)"/>
+  <path fill="#98bced" d="M98 76l20-6v21l37-6q9 1 9 15 0 5-5 7l-43 10q-8 2-13-5l-5-8z"/>
+  <path fill="url(#shell)" d="M110 98l8-7 36-6q6 1 8 8l-44 10z"/>
+  <path fill="#dcecff" d="M96 75l16-5 6 32q2 12-8 14-9 2-12-10z"/>
+  <circle cx="108" cy="105" r="7" fill="#356bf1"/>
+  <circle cx="108" cy="105" r="3" fill="#d9ebff"/>
+  <!-- Chassis -->
+  <path fill="#336af2" d="M85 28l31-10q22 2 25 22l2 19q1 11-9 15l-38 12z"/>
+  <path fill="#b3d1fb" d="M45 46l66-26q19 3 22 23l2 17q1 12-9 16L61 98z"/>
+  <path fill="#6796d9" stroke="none" d="M67 88l60-20 4-3q-1 6-8 9L66 94z"/>
+  <path stroke="#5479ac" stroke-width="1.1" d="M122 48l2 16q.5 8-5 12"/>
+  <path d="M96 66l1 5m4-7 1 5m4-7 1 5m4-7 1 5"/>
+  <g transform="translate(55 69) skewY(15) rotate(-7)">
+    <rect x="-26" y="-29" width="52" height="58" rx="15" fill="url(#shell)"/>
+    <rect x="-22" y="-25" width="44" height="50" rx="12" fill="#203e68"/>
+    <circle r="18" fill="#101e3c" stroke="#7799cb" stroke-width="1"/>
+    <circle r="15" fill="#376fff"/>
+    <circle r="12" fill="url(#glass)"/>
+    <circle r="6.5" fill="#081933"/>
+    <path stroke="#98dcff" d="M-10 1Q-10-7-3-9M5 9l2-2"/>
+    <circle cx="-4" cy="-5" r="2.7" fill="white" stroke="none"/>
+    <circle cx="3" cy="3" r="1.3" fill="#7ddcff" stroke="none"/>
+  </g>
+  <!-- Weather shield -->
+  <path fill="url(#shell)" d="M23 55q-2-15 10-19l69-22q7-2 14 1l12 5q10 4 12 15l1 6-60 20q-4-13-15-16l-21-6q-14-4-16 14z"/>
+  <path fill="#b3d1fb" d="M68 44l64-21q8 5 9 18L81 61q-3-12-13-17z"/>
+  <path fill="#3169ef" d="M80 56l60-20 1 5-60 20z"/>
+  <path stroke="#fff" d="M80 45l50-16"/>
+  <circle cx="134" cy="76" r="11" fill="#ff883e" stroke="#fff" stroke-width="2"/>
+  <path stroke="#fff" stroke-width="2.2" d="M130 72l8 8m0-8-8 8"/>
+</svg>
