@@ -1,0 +1,4 @@
+# Dependencies are listed in pyproject.toml. This installs the falldetect package (editable)
+# plus the dev tools, so `python -m falldetect.<module>` works from anywhere.
+# Run from ml/:  pip install -r requirements.txt
+-e .[dev]

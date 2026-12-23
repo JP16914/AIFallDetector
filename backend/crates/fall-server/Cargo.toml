@@ -1,0 +1,16 @@
+[package]
+name = "fall-server"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum = "0.8"
+fall-frontend = { path = "../../../frontend" }
+fall-proto = { path = "../fall-proto" }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread"] }
+
+[dev-dependencies]
+sqlx.workspace = true
+rusqlite.workspace = true
