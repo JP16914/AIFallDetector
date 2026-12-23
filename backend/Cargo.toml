@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/fall-proto", "crates/fall-core", "crates/fall-server"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+sqlx = { version = "0.8.6", default-features = false, features = ["postgres"] }
+rusqlite = { version = "0.32.1", features = ["bundled"] }

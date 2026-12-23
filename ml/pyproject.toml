@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "falldetect"
+version = "0.1.0"
+description = "Fall detection ML: dataset readers, pose extraction, features, training and inference"
+requires-python = ">=3.10"
+dependencies = [
+    "rtmlib",
+    "onnxruntime",
+    "opencv-python",
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "tqdm",
+    "scikit-learn",
+    # added later: torch, mlflow, optuna
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]   # tests run without installing the package
